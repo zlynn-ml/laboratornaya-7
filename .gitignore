@@ -1,0 +1,39 @@
+# Скомпилированные исполняемые файлы и библиотеки
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Объектные и промежуточные файлы компиляции
+*.o
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.idb
+
+# Папки сборки (CMake и другие)
+build/
+cmake-build-*/
+x64/
+x86/
+Debug/
+Release/
+
+# Настройки Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Настройки CLion и других IDE JetBrains
+.idea/
+
+# Настройки VS Code
+.vscode/
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
